@@ -1,5 +1,7 @@
 # node-kit
 
+> **Note:** an old personal project, no longer actively maintained.
+
 🐢🚀 A Node.js Kit with TypeScript, REST, TypeORM, PostgreSQL and awesome tools.
 
 ## Features
@@ -31,24 +33,19 @@ docker network create node-kit-net
 
 docker run --name node-kit-db -it -p 5432:5432 --network=node-kit-net -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=postgres postgres
 
-docker build . -t 103cuong/node-kit
+docker build . -t cuongtk8/node-kit
 
-docker run --name node-kit -it -p 9000:9000 --network=node-kit-net --env-file ./.env 103cuong/node-kit
+docker run --name node-kit -it -p 9000:9000 --network=node-kit-net --env-file ./.env cuongtk8/node-kit
 ```
 
 ## Related
 
+- [node-graphql-kit](https://github.com/cuongtk8/node-graphql-kit) - 🧘🚀 A Node.js Kit with GraphQL, Prisma, PostgreSQL, MongoDB and awesome tools. [![GitHub stars](https://img.shields.io/github/stars/cuongtk8/node-graphql-kit?style=social)](https://github.com/cuongtk8/node-graphql-kit/stargazers)
 
-- [node-graphql-kit](https://github.com/103cuong/node-graphql-kit) - 🧘🚀 A Node.js Kit with GraphQL, Prisma, PostgreSQL, MongoDB and awesome tools. [![GitHub stars](https://img.shields.io/github/stars/103cuong/node-graphql-kit?style=social)](https://github.com/cuongndc9/node-graphql-kit/stargazers)
+- [node-boilerplate](https://github.com/cuongtk8/node-boilerplate) - 🌏🚀 A Node.js boilerplate with RESTful, GraphQL, Prisma, PostgreSQL and awesome tools. [![GitHub stars](https://img.shields.io/github/stars/cuongtk8/node-boilerplate?style=social)](https://github.com/cuongtk8/node-boilerplate/stargazers)
 
-- [node-boilerplate](https://github.com/103cuong/node-boilerplate) - 🌏🚀 A Node.js boilerplate with RESTful, GraphQL, Prisma, PostgreSQL and awesome tools. [![GitHub stars](https://img.shields.io/github/stars/103cuong/node-boilerplate?style=social)](https://github.com/cuongndc9/node-boilerplate/stargazers)
-
-- [node-rest-boilerplate](https://github.com/103cuong/node-rest-boilerplate) - 🌌🚀 A Node.js boilerplate with RESTful, Prisma, PostgreSQL and awesome tools. [![GitHub stars](https://img.shields.io/github/stars/103cuong/node-rest-boilerplate?style=social)](https://github.com/cuongndc9/node-rest-boilerplate/stargazers)
-
-## Contributors
-
-[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/0)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/0)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/1)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/1)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/2)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/2)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/3)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/3)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/4)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/4)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/5)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/5)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/6)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/6)[![](https://sourcerer.io/fame/103cuong/103cuong/node-kit/images/7)](https://sourcerer.io/fame/103cuong/103cuong/node-kit/links/7)
+- [node-rest-boilerplate](https://github.com/cuongtk8/node-rest-boilerplate) - 🌌🚀 A Node.js boilerplate with RESTful, Prisma, PostgreSQL and awesome tools. [![GitHub stars](https://img.shields.io/github/stars/cuongtk8/node-rest-boilerplate?style=social)](https://github.com/cuongtk8/node-rest-boilerplate/stargazers)
 
 ## License
 
-MIT © [cuongndc9](https://github.com/cuongndc9)
+MIT © [cuongtk8](https://github.com/cuongtk8)
